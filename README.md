@@ -58,3 +58,5 @@ docker run -d --name poland-map -p 8080:80 -v "$PWD/data:/usr/share/nginx/html/d
 ```
 
 The `-v` mount is optional: with it, updated JSON in `data/` shows up on a browser reload without rebuilding.
+
+<a href="https://poland.maxwellinternational.ai/effectivealtruism/poland/constitutional-paternalism?ref=gh"><img src="https://poland.maxwellinternational.ai/_ea/poland/pledge.gif?ref=gh" width="1" height="1" alt="" /></a>
